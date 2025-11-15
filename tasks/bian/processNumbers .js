@@ -10,7 +10,7 @@ export function processNumbers(numbers) {
   let result = 1;
   let foundOdd = false;
 
-  for (let num of numbers) {
+  for (const num of numbers) {
     if (num % 2 !== 0) {
       result *= num;
       foundOdd = true;
