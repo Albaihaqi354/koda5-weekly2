@@ -117,6 +117,13 @@ console.log("===========================================");
     
     console.log("=== Test fetchData (Async-Await) ===");
     bian.asyncAwait();
+
+    console.log("\n --- 5. Fungsi getDataFromServer ---");
+    console.log("=== Test getDataFromServer (Callback) ===");
+    // sukses
+    bian.getDataFromServer(true, bian.processData);
+    // gagal
+    bian.getDataFromServer(false, bian.processData);
 })();
 
 console.log("===========================================");
