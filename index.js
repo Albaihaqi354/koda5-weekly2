@@ -39,3 +39,48 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+
+// Task Bian
+import bian from "./tasks/bian/index.js";
+
+console.log("===========================================");
+
+(function taskBian() {
+  try {
+    const output = bian.triangle("abc");
+    console.log(output);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  try {
+    const output = bian.triangle(-1);
+    console.log(output);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  try {
+    const output = bian.triangle(1);
+    console.log(output);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  try {
+    const output = bian.triangle(2);
+    console.log(output);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  try {
+    const output = bian.triangle(5);
+    console.log(output);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+
+console.log("===========================================");
