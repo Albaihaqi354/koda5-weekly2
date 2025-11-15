@@ -1,7 +1,9 @@
 import { triangle } from "./funcTriangle.js"
+import { buatRentang } from "./buatRentang.js"
 
 const func = {
-    triangle
+    triangle,
+    buatRentang
 }
 
 export default func

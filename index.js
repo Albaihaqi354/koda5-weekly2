@@ -81,6 +81,20 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
+  console.log("\n");
+  try {
+      const output = bian.buatRentang(1, 5);
+      console.log(output);
+    } catch (error) {
+      console.log(error.message);
+    }
+  
+    try {
+      const output = bian.buatRentang(5, 10);
+      console.log(output);
+    } catch (error) {
+      console.log(error.message);
+    }
 })();
 
 console.log("===========================================");
