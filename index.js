@@ -47,6 +47,7 @@ import bian from "./tasks/bian/index.js";
 console.log("===========================================");
 
 (function taskBian() {
+  console.log("\n --- 1. Fungsi Triangle ---");
   try {
     const output = bian.triangle("abc");
     console.log(output);
@@ -81,7 +82,8 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
-  console.log("\n");
+
+  console.log("\n --- 2. Fungsi buatRentang ---");
   try {
       const output = bian.buatRentang(1, 5);
       console.log(output);
@@ -92,6 +94,19 @@ console.log("===========================================");
     try {
       const output = bian.buatRentang(5, 10);
       console.log(output);
+    } catch (error) {
+      console.log(error.message);
+    }
+
+    console.log("\n --- 3. Fungsi processNumbers ---");
+    try {
+      console.log(bian.processNumbers([1, 2, 3, 4, 5]));
+    } catch (error) {
+      console.log(error.message);
+    }
+
+    try {
+      console.log(bian.processNumbers([2, 4, 6, 8]));
     } catch (error) {
       console.log(error.message);
     }
