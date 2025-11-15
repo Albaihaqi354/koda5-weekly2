@@ -110,6 +110,13 @@ console.log("===========================================");
     } catch (error) {
       console.log(error.message);
     }
+
+    console.log("\n --- 4. Fungsi fetchData ---");
+    console.log("=== Test fetchData (Then-Catch) ===");
+    bian.thenCatch();
+    
+    console.log("=== Test fetchData (Async-Await) ===");
+    bian.asyncAwait();
 })();
 
 console.log("===========================================");
